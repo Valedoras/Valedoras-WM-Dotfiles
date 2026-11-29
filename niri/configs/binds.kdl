@@ -6,7 +6,7 @@ binds {
     Mod+Shift+grave { spawn "zen-beta"; }
     Mod+Z           { spawn "zen-beta"; }
     Mod+X           { spawn-sh "zeditor /home/nixdoras"; }
-    Mod+Alt+C       { spawn-sh "zeditor /home/valedoras/.config"; }
+    Mod+C           { spawn-sh "zeditor /home/valedoras/.config"; }
 
     // Menu & Terminals
 
@@ -16,7 +16,7 @@ binds {
     Mod+Space       { spawn "foot"; }
     Mod+Return      { spawn "foot"; }
     Super+Backspace { spawn-sh "noctalia msg session lock"; }
-    Super+P         { spawn-sh "noctalia msg panel-toggle session"; }
+    Super+Escape    { spawn-sh "noctalia msg panel-toggle session"; }
 
     Mod+O repeat=false   { toggle-overview; }
     Mod+Q repeat=false   { close-window; }
@@ -163,9 +163,9 @@ binds {
 
     Mod+Ctrl+F { expand-column-to-available-width; }
 
-    Mod+C { center-column; }
+    Mod+Ctrl+C { center-column; }
 
-    Mod+Ctrl+C { center-visible-columns; }
+    Mod+Alt+C { center-visible-columns; }
 
     Mod+Ctrl+Left  { set-column-width "-1%"; }
     Mod+Ctrl+Right { set-column-width "+1%"; }
@@ -186,7 +186,7 @@ binds {
     Ctrl+Shift+F { screenshot-screen; }
     Ctrl+Shift+W { screenshot-window; }
 
-    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    Mod+Ctrl+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
     Mod+Shift+E     { quit; }
     Ctrl+Alt+Delete { quit; }
